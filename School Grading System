@@ -1,0 +1,29 @@
+```javasript
+
+let input = prompt("Enter your exam score (0-100):");
+
+let score = parseFloat(input);
+let grade;
+
+if (isNaN(score) || score < 0 || score > 100) {
+    alert("Error: Please enter a number between 0 and 100.");
+} 
+else {
+    if (score >= 70) {
+        grade = "A";
+    } else if (score >= 60) {
+        grade = "B";
+    } else if (score >= 50) {
+        grade = "C";
+    } else if (score >= 45) {
+        grade = "D";
+    } else {
+        grade = "F";
+    }
+
+    alert("Your score is " + score + ". Your Grade is: " + grade);
+}
+
+
+```
+we use String Concatenation (joining text and variables with the + sign) to show the final result. This gives the student their original score and their earned grade in one clear sentence.
